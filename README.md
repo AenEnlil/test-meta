@@ -5,6 +5,7 @@ CodeceptJS tests reported to Testomat.io.
 ## 1. Setup
 
 ```
+cd test-meta
 npm install
 ```
 
