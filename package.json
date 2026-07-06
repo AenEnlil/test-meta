@@ -1,0 +1,17 @@
+{
+  "name": "cjs",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "test": "npx codeceptjs run"
+  },
+  "dependencies": {
+    "@testomatio/reporter": "^2.9.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "check-tests": "^0.20.0",
+    "codeceptjs": "^3.7.3"
+  }
+}
